@@ -1,12 +1,12 @@
-# Data Analysis Projects
+# Applied Math Projects
 
-Two projects completed during master's studies at HSE University. They demonstrate numerical modeling, visual analysis of convergence, and validation against reference calculations. The original course staff provided the exercise designs and starter code.
+A portfolio of applied mathematics coursework completed in HSE University's [Big Data Analytics master's program](https://www.hse.ru/ma/bigdata-analytics/) («Аналитика больших данных»). The two projects apply differential calculus and linear algebra to numerical optimization, eigenvalue estimation, and mathematical modeling. Course staff provided the original exercise designs and starter code.
 
-## [Power iteration and matrix population models](power_method.ipynb)
+## [Power Method](power_method.ipynb)
 
 Estimates eigenvalues with normalized and unnormalized power iteration, Rayleigh quotients, and residual checks. Uses NumPy and Matplotlib to compare iteration paths, measure how the spectral ratio affects convergence, and apply shifted inverse iteration. In a hypothetical plant nursery, dominant eigenvalues of 0.8633 and 1.1165 predict decline and growth, respectively. A 20-year simulation shows the annual population ratios approaching those estimates.
 
-## [Linear regression with gradient descent](gradient_descent.ipynb)
+## [Gradient Descent](gradient_descent.ipynb)
 
 Fits linear regression with vectorized batch gradient descent on a reproducible synthetic dataset of 1,000 observations and 10 features. Uses NumPy for optimization, pandas for summary statistics and coefficient comparisons, Matplotlib to plot convergence, and scikit-learn for an ordinary least-squares reference. After 3,096 updates, training MSE fell from 30.361244 to 0.249274, compared with 0.248987 for the reference fit.
 
