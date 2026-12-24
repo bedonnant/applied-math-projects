@@ -1,6 +1,8 @@
 # Applied Math Projects
 
-A portfolio of applied mathematics coursework completed in HSE University's [Big Data Analytics master's program](https://www.hse.ru/ma/bigdata-analytics/) («Аналитика больших данных»). The three projects apply differential calculus and linear algebra to numerical optimization, eigenvalue estimation, mathematical modeling, and dimensionality reduction. Course staff provided the original exercise designs and starter code.
+A portfolio of applied mathematics projects in Python, covering numerical optimization, eigenvalue estimation, mathematical modeling, and dimensionality reduction.
+
+**Source:** Educational materials from HSE University's [Big Data Analytics master's program](https://www.hse.ru/ma/bigdata-analytics/) («Аналитика больших данных»). The original problem designs and starter code were provided by course staff.
 
 ## [Power Method](power_method.ipynb)
 
